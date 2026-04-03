@@ -1,2 +1,0 @@
-# dinosaurGame
-chrome dinosaur game
