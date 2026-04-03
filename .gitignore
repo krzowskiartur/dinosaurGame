@@ -1,0 +1,36 @@
+# Pliki systemowe / edytorów
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Katalogi zależności (popularne)
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv
+venv/
+env/
+
+# Pliki IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# Logi i bazy danych
+*.log
+*.sqlite
+*.db
+
+# Pliki z wrażliwymi danymi
+*.pem
+*.key
+*.crt
+.secrets
+config.local.*
